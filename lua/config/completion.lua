@@ -1,8 +1,8 @@
--- Native Neovim 0.12 completion (barest setup: LSP + current buffer).
-
 vim.o.autocomplete = true
 vim.o.completeopt = 'menuone,popup,nearest,longest,fuzzy'
 vim.o.complete = '.^12,o'
+-- Overrides default omnifunc behaviour for sql completion that requires dbext for column/table compeletions 
+vim.g.omni_sql_default_compl_type = 'syntax'
 
 -- Ensure LSP omnifunc is wired up (it usually is on attach, but be safe).
 vim.api.nvim_create_autocmd('LspAttach', {
