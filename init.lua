@@ -6,4 +6,4 @@ require("config.completion")
 
 -- Enable native LSP servers
 vim.lsp.enable("lua_ls")
-vim.lsp.enable("gdscript") -- Custom Godot LSP
+vim.opt.exrc = true
