@@ -23,7 +23,7 @@ Neovim installs them on first launch. LSP servers are managed by Mason.
 | Path | Purpose |
 |---|---|
 | `init.lua` | Entry point |
-| `lua/config/` | Options, keymaps, completion, Godot integration |
+| `lua/config/` | Options, keymaps, completion |
 | `plugin/` | Plugin declarations and setup |
 | `lsp/` | Native LSP server configuration |
 | `nvim-pack-lock.json` | Pinned plugin revisions |
